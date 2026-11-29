@@ -33,5 +33,4 @@ class Solution:
             a = ListNode(i)
             head.next = a
             head = a
-        print(ans)
         return l3
