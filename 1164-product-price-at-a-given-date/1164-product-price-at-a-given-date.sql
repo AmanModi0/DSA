@@ -1,5 +1,5 @@
 SELECT product_id,
-       COALESCE(new_price, 10) AS price
+       new_price AS price
 FROM Products
 WHERE (product_id, change_date) IN (
       SELECT product_id, MAX(change_date)
